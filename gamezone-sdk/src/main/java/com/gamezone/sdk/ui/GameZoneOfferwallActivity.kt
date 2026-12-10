@@ -679,7 +679,7 @@ private fun OfferCardItem(offer: GameZoneOffer, onClick: () -> Unit) {
                     Text(
                         text = "🪙 ${offer.totalRewardCoins}",
                         color = Color.White,
-                        fontSize = 12.sp,
+                        fontSize = 15.sp,
                         fontWeight = FontWeight.ExtraBold,
                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
                     )
@@ -748,7 +748,7 @@ private fun ActiveOfferCardItem(offer: GameZoneOffer, onClick: () -> Unit) {
                     Text(
                         "🪙 ${prog.earnedRewardCoins}",
                         color = Color.White,
-                        fontSize = 12.sp,
+                        fontSize = 15.sp,
                         fontWeight = FontWeight.Bold,
                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
                     )
@@ -786,7 +786,7 @@ private fun ActiveOfferCardItem(offer: GameZoneOffer, onClick: () -> Unit) {
                                 fontWeight = FontWeight.SemiBold,
                                 color = Color(0xFF1E293B),
                             )
-                            Text("+${next.rewardCoins} 🪙", fontSize = 11.sp, fontWeight = FontWeight.Bold, color = Color(0xFFB45309))
+                            Text("+${next.rewardCoins} 🪙", fontSize = 14.sp, fontWeight = FontWeight.Bold, color = Color(0xFFB45309))
                         }
                         if (next.progressFraction > 0f) {
                             Spacer(Modifier.height(5.dp))
@@ -863,7 +863,7 @@ private fun OfferDetailsBottomSheet(
                     Spacer(Modifier.height(4.dp))
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Surface(color = Color(0xFF1E1B4B), shape = RoundedCornerShape(12.dp)) {
-                            Text("🪙 ${offer.totalRewardCoins}", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp))
+                            Text("🪙 ${offer.totalRewardCoins}", color = Color.White, fontSize = 15.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp))
                         }
                         Spacer(Modifier.width(8.dp))
                         val prog = offer.progress
@@ -1040,7 +1040,7 @@ private fun MilestoneRow(index: Int, milestone: GameZoneMilestone) {
                 }
             } else {
                 Surface(color = Color(0xFF1E1B4B), shape = RoundedCornerShape(12.dp)) {
-                    Text("🪙 ${milestone.rewardCoins}", color = Color.White, fontSize = 11.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp))
+                    Text("🪙 ${milestone.rewardCoins}", color = Color.White, fontSize = 14.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp))
                 }
             }
         }
