@@ -6,14 +6,29 @@ A 100% native **Jetpack Compose** Android SDK for integrating the **GameZone Rew
 
 ## 📦 Installation
 
-Include the `:gamezone-sdk` module in your Android project (`settings.gradle.kts` / JitPack):
+Include the `:gamezone-sdk` module in your Android project:
+
+**Step 1 — Add JitPack repository** in your root `settings.gradle.kts`:
 
 ```kotlin
-// app/build.gradle.kts
-dependencies {
-    implementation(project(":gamezone-sdk"))
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://jitpack.io") }
+    }
 }
 ```
+
+**Step 2 — Add dependency** in your app's `build.gradle.kts`:
+
+```kotlin
+dependencies {
+    implementation("com.github.aslamSk301:gamezone_android_sdk:1.0.0")
+}
+```
+
+**Source:** [github.com/aslamSk301/gamezone_android_sdk](https://github.com/aslamSk301/gamezone_android_sdk)
 
 ---
 
